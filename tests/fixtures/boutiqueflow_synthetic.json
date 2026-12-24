@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "record_ref": "SYN-SKU-1",
+  "sku_class": "leather-goods",
+  "days_of_cover": 10,
+  "sell_through": "fast",
+  "tourist_season": "peak",
+  "supplier_lead_days": 14,
+  "_note": "synthetic test fixture; not real client data"
+}
